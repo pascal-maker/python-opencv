@@ -1,0 +1,6 @@
+# no "path:" key -> Ultralytics uses this file's folder
+train: images/train
+val:   images/train   # small dataset — reuse train as val
+
+nc: 1
+names: ['jerseynumber']
