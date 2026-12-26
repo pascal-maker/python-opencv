@@ -43,3 +43,34 @@ tests/                  test_consensus.py, test_gating.py, test_schema.py, test_
 
 ## Status
 A first draft of most `jersey_reader/` modules exists (not yet in this repo, not tested): `jersey_reader_draft.zip` from the Aside session of 26 Dec 2026. Still to do: `cli.py`, roster JSON, tests, a real run on the FC Berdi footage.
+
+## FC Berdi squad 2023-2024 (LZV Cup, 1e Klasse Gent)
+Source: https://www.lzvcup.be/history/teams/1202/2023 (team page: https://www.lzvcup.be/teams/detail/1202). Footage for the LinkedIn post was shot during this season.
+
+| # | Player | Matches | Goals |
+|---|---|---|---|
+| 1 | Sebastien De Brauwere | 18 | 1 |
+| 2 | Lennert Verhoie | 2 | 1 |
+| 3 | Vincent Reynvoet | 5 | 1 |
+| 5 | Mathias Stevens | 4 | 0 |
+| 6 | Bernard Vermeeren | 0 | 0 |
+| 7 | Sergio Ramos | 13 | 22 |
+| 8 | Simon De Geyter | 21 | 4 |
+| 9 | Robin Speeckaert | 0 | 0 |
+| 10 | Michaël Vermeeren | 21 | 40 |
+| 11 | Emilio van der Linden | 11 | 6 |
+| 12 | Frank Burssens | 0 | 0 |
+| 13 | Matthias Reyntjens | 0 | 0 |
+| 14 | Thibault Stevens | 20 | 18 |
+| 17 | Dimitri Stevens | 0 | 0 |
+| 95 | Nathan Isahakyan | 0 | 0 |
+| 95 | Maxim De Braeckeleer | 1 | 0 |
+| 96 | Kyanu Delrue | 12 | 8 |
+| 97 | Florian Decoster | 0 | 0 |
+| 98 | Robben Scheire | 4 | 3 |
+| 99 | Florian Goossens | 0 | 0 |
+
+Notes for the reader:
+- Use this only as a **roster check after** the VLM reads a number (number -> expected name), never as a hint in the prompt, otherwise the model "reads" names it was told.
+- **#95 is shared** by Nathan Isahakyan and Maxim De Braeckeleer, so #95 can't be resolved to one name from the number alone. `ROSTER` in `football_tracking.py` only has Isahakyan.
+- Players with 0 matches are unlikely to be in the footage; the regulars were #1, #7, #8, #10, #11, #14, #96.
