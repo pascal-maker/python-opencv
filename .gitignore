@@ -1,3 +1,13 @@
 .env
 .env.*
 !.env.example
+
+# macOS / Python junk
+.DS_Store
+__pycache__/
+*.pyc
+
+# run outputs
+runs/detect/
+ultralytics_rc_output/
+*_tracked.mp4
