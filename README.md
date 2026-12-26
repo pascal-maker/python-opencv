@@ -11,12 +11,13 @@ football/                 main project (FC Berdi)
   train_jersey_detector.py  converts the Roboflow COCO export to YOLO and trains the jersey-number detector
   jerseydetection/          Roboflow COCO export (classes: people, ball, jerseynumber, logo)
   jerseydetection_yolo/     converted dataset + trained detector (runs/jersey_detector/weights/best.pt)
-  reference/                Roboflow basketball notebook used as reference
 models/                   YOLO weights (yolov8-soccer.pt is the main player/ball/referee detector)
 experiments/              other, older CV experiments (pose, region counting, segmentation, RF-DETR, finger counter, ...)
 archive/football-attempts/  first FC Berdi attempts (hard-coded paths, kept for history)
 notes/                    plans, e.g. the after-exams jersey/sponsor reader
 ```
+
+Reference: Roboflow's [basketball AI notebook](https://github.com/roboflow/notebooks/blob/main/notebooks/basketball-ai-how-to-detect-track-and-identify-basketball-players.ipynb) (team classification + jersey numbers), which the tracking pipeline is based on.
 
 ## Football tracking (`football/football_tracking.py`)
 
