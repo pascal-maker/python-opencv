@@ -18,10 +18,10 @@ Use SAM 3 (or the existing YOLO + ByteTrack tracker) for tracking/segmentation a
 5. **CLI + tests**: `python -m jersey_reader run --input ... --output ... --dry-run` (gating + mock VLM), unit tests for consensus and gating.
 
 ## Reuse from this repo
-- `football_tracking.py`: YOLOv8 (`yolov8-soccer.pt`) + ByteTrack, SAM2 masks, `ROSTER` dict (number -> name), `ConsecutiveValueTracker` voting idea
-- `jerseydetection_yolo/runs/jersey_detector/weights/best.pt`: jersey-number box detector (mAP50 0.42, 41 images)
+- `football/football_tracking.py`: YOLOv8 (`yolov8-soccer.pt`) + ByteTrack, SAM2 masks, `ROSTER` dict (number -> name), `ConsecutiveValueTracker` voting idea
+- `football/jerseydetection_yolo/runs/jersey_detector/weights/best.pt`: jersey-number box detector (mAP50 0.42, 41 images)
 - Roboflow dataset classes already include `logo` and `jerseynumber`
-- `yolov8n-pose.pt`: shoulders/face keypoints for front vs back
+- `models/yolov8n-pose.pt`: shoulders/face keypoints for front vs back
 - SAM 3 in Ultralytics: `SAM("sam3.pt").predict(frame, bboxes=...)` (weights need Hugging Face access approval)
 
 ## File plan
